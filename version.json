@@ -1,5 +1,5 @@
 {
-  "version": "2.6.9",
-  "changelog": "Fixed event timestamp error + logo path",
+  "version": "2.6.10",
+  "changelog": "Fix for captcha solver related issues",
   "important_update": true
 }
