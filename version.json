@@ -1,5 +1,5 @@
 {
-  "version": "2.6.10",
-  "changelog": "Fix for captcha solver related issues",
-  "important_update": true
+  "version": "2.6.11",
+  "changelog": "Fix requirements conflict and imporve weekly runtime tracker handling",
+  "important_update": false
 }
