@@ -1,5 +1,5 @@
 {
-  "version": "2.6.11",
-  "changelog": "Fix requirements conflict and imporve weekly runtime tracker handling",
+  "version": "2.6.12",
+  "changelog": "Fix huntbot updater being always active",
   "important_update": false
 }
