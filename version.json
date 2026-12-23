@@ -1,5 +1,5 @@
 {
-  "version": "2.6.12",
-  "changelog": "Fix huntbot updater being always active",
-  "important_update": false
+  "version": "2.6.13",
+  "changelog": "Fix error caused by new discord component",
+  "important_update": true
 }
